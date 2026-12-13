@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: 0f57106655843954f8f7259459adf9fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -670613271198141525
+    second: Chidori_0
+  - first:
+      213: 8349536997478517995
+    second: Chidori_1
+  - first:
+      213: 5521707899995589755
+    second: Chidori_2
+  - first:
+      213: -7558773491881330181
+    second: Chidori_3
+  - first:
+      213: 1139285916313076003
+    second: Chidori_4
+  - first:
+      213: 1400806549873974673
+    second: Chidori_5
+  - first:
+      213: 2502117428588166521
+    second: Chidori_6
+  - first:
+      213: 6184731718894177930
+    second: Chidori_7
+  - first:
+      213: 2769983222618946465
+    second: Chidori_8
+  - first:
+      213: -4674074974134943369
+    second: Chidori_9
+  - first:
+      213: -525139010123936906
+    second: Chidori_10
+  - first:
+      213: 1117203172293301464
+    second: Chidori_11
+  - first:
+      213: -2563853632994997727
+    second: Chidori_12
+  - first:
+      213: 3414504986776798370
+    second: Chidori_13
+  - first:
+      213: 8016520758330311640
+    second: Chidori_14
+  - first:
+      213: -667631431991163569
+    second: Chidori_15
+  - first:
+      213: -2988477009352243936
+    second: Chidori_16
+  - first:
+      213: 3380265932467805845
+    second: Chidori_17
+  - first:
+      213: 4588195934952731101
+    second: Chidori_18
+  - first:
+      213: -6935765625239941472
+    second: Chidori_19
+  - first:
+      213: 8304167238785033826
+    second: Chidori_20
+  - first:
+      213: 5686646622271590462
+    second: Chidori_21
+  - first:
+      213: 8581845050198763523
+    second: Chidori_22
+  - first:
+      213: -3431517635334601484
+    second: Chidori_23
+  - first:
+      213: -7732285701977232181
+    second: Chidori_24
+  - first:
+      213: -2767950089858900025
+    second: Chidori_25
+  - first:
+      213: -8234996443637180657
+    second: Chidori_26
+  - first:
+      213: 4230775489852804284
+    second: Chidori_27
+  - first:
+      213: 1540373247881293672
+    second: Chidori_28
+  - first:
+      213: -3550316196556825370
+    second: Chidori_29
+  - first:
+      213: 2880202299176056872
+    second: Chidori_30
+  - first:
+      213: -39591983672644428
+    second: Chidori_31
+  - first:
+      213: 2347226400637110211
+    second: Chidori_32
+  - first:
+      213: 6631440206339759289
+    second: Chidori_33
+  - first:
+      213: 8139448892032135581
+    second: Chidori_34
+  - first:
+      213: -2320213248606239268
+    second: Chidori_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chidori_0
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 24
+        width: 73
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3729c68c081b6f0800000000000000
+      internalID: -670613271198141525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_1
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 17
+        width: 82
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec40b559a38fd370800000000000000
+      internalID: 8349536997478517995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_2
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 17
+        width: 74
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c84bc641c01ac40800000000000000
+      internalID: 5521707899995589755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_3
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 21
+        width: 75
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf936c6ae87d91790800000000000000
+      internalID: -7558773491881330181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_4
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 22
+        width: 86
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3214273318e8fcf00800000000000000
+      internalID: 1139285916313076003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_5
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 42
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d5744a22aa07310800000000000000
+      internalID: 1400806549873974673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_6
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 24
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97dbf456b8e49b220800000000000000
+      internalID: 2502117428588166521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_7
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 32
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e47cfeab494d550800000000000000
+      internalID: 6184731718894177930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_8
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 36
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab7ef1a015f07620800000000000000
+      internalID: 2769983222618946465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_9
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 21
+        width: 60
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771c4294399522fb0800000000000000
+      internalID: -4674074974134943369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_10
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 44
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bccd34ad456b8f0800000000000000
+      internalID: -525139010123936906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_11
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 39
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d45b72bd5a118f00800000000000000
+      internalID: 1117203172293301464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_12
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 23
+        width: 79
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a0d3564bc5b6cd0800000000000000
+      internalID: -2563853632994997727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_13
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 45
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a481a4d132c26f20800000000000000
+      internalID: 3414504986776798370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_14
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 43
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3c2d60827604f60800000000000000
+      internalID: 8016520758330311640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_15
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 47
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f450847ffb81cb6f0800000000000000
+      internalID: -667631431991163569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_16
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 28
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025432e5efbc686d0800000000000000
+      internalID: -2988477009352243936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_17
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 41
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e1917c4fd19ee20800000000000000
+      internalID: 3380265932467805845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_18
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 24
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1bfbeb4eb8caf30800000000000000
+      internalID: 4588195934952731101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_19
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 26
+        width: 140
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae453e39e53fbf90800000000000000
+      internalID: -6935765625239941472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_20
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 24
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266e7373b145e3370800000000000000
+      internalID: 8304167238785033826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_21
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 28
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e305cab49f60bee40800000000000000
+      internalID: 5686646622271590462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_22
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 28
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308aa86ca96d81770800000000000000
+      internalID: 8581845050198763523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_23
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 24
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4846144ecc060d0800000000000000
+      internalID: -3431517635334601484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_24
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 25
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcca0d71f1761b490800000000000000
+      internalID: -7732285701977232181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_25
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 24
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf13f9fe044699d0800000000000000
+      internalID: -2767950089858900025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_26
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07966a8d5a67bd80800000000000000
+      internalID: -8234996443637180657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_27
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 30
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc0b1574ebb6ba30800000000000000
+      internalID: 4230775489852804284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_28
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 25
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86faa75ce41806510800000000000000
+      internalID: 1540373247881293672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_29
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 27
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec1ae7ca3ebabec0800000000000000
+      internalID: -3550316196556825370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_30
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 38
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828f6ab2bb888f720800000000000000
+      internalID: 2880202299176056872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_31
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 21
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc2d35fc47537ff0800000000000000
+      internalID: -39591983672644428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_32
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 31
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7c469a9f5039020800000000000000
+      internalID: 2347226400637110211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_33
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 26
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcdf189bbb970c50800000000000000
+      internalID: 6631440206339759289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_34
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 29
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91b50584a125f070800000000000000
+      internalID: 8139448892032135581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chidori_35
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd58ba9e752fccfd0800000000000000
+      internalID: -2320213248606239268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Chidori_0: -670613271198141525
+      Chidori_1: 8349536997478517995
+      Chidori_10: -525139010123936906
+      Chidori_11: 1117203172293301464
+      Chidori_12: -2563853632994997727
+      Chidori_13: 3414504986776798370
+      Chidori_14: 8016520758330311640
+      Chidori_15: -667631431991163569
+      Chidori_16: -2988477009352243936
+      Chidori_17: 3380265932467805845
+      Chidori_18: 4588195934952731101
+      Chidori_19: -6935765625239941472
+      Chidori_2: 5521707899995589755
+      Chidori_20: 8304167238785033826
+      Chidori_21: 5686646622271590462
+      Chidori_22: 8581845050198763523
+      Chidori_23: -3431517635334601484
+      Chidori_24: -7732285701977232181
+      Chidori_25: -2767950089858900025
+      Chidori_26: -8234996443637180657
+      Chidori_27: 4230775489852804284
+      Chidori_28: 1540373247881293672
+      Chidori_29: -3550316196556825370
+      Chidori_3: -7558773491881330181
+      Chidori_30: 2880202299176056872
+      Chidori_31: -39591983672644428
+      Chidori_32: 2347226400637110211
+      Chidori_33: 6631440206339759289
+      Chidori_34: 8139448892032135581
+      Chidori_35: -2320213248606239268
+      Chidori_4: 1139285916313076003
+      Chidori_5: 1400806549873974673
+      Chidori_6: 2502117428588166521
+      Chidori_7: 6184731718894177930
+      Chidori_8: 2769983222618946465
+      Chidori_9: -4674074974134943369
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

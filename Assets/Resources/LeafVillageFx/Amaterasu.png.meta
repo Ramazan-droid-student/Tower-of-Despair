@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: 7ccc93247ddaaf043b442f59928bd64d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2703693345835125176
+    second: Amaterasu_0
+  - first:
+      213: 4689084886404063809
+    second: Amaterasu_1
+  - first:
+      213: -6004662346134242042
+    second: Amaterasu_2
+  - first:
+      213: 3321738823503911052
+    second: Amaterasu_3
+  - first:
+      213: 2530719601458430161
+    second: Amaterasu_4
+  - first:
+      213: 6631854509296116226
+    second: Amaterasu_5
+  - first:
+      213: -425069167944597489
+    second: Amaterasu_6
+  - first:
+      213: -845927858475330123
+    second: Amaterasu_7
+  - first:
+      213: -5424245131276146503
+    second: Amaterasu_8
+  - first:
+      213: -3517227011359791773
+    second: Amaterasu_9
+  - first:
+      213: -4255113083376191960
+    second: Amaterasu_10
+  - first:
+      213: 4581980784940970906
+    second: Amaterasu_11
+  - first:
+      213: -2073938199699228181
+    second: Amaterasu_12
+  - first:
+      213: 289595177293976714
+    second: Amaterasu_13
+  - first:
+      213: 8131465590124733937
+    second: Amaterasu_14
+  - first:
+      213: 4702318271106120501
+    second: Amaterasu_15
+  - first:
+      213: 5832133335275006530
+    second: Amaterasu_16
+  - first:
+      213: -3658317650686015999
+    second: Amaterasu_17
+  - first:
+      213: 4385136866784983059
+    second: Amaterasu_18
+  - first:
+      213: -3501321093552544833
+    second: Amaterasu_19
+  - first:
+      213: 877727611525260973
+    second: Amaterasu_20
+  - first:
+      213: 1253621642108028876
+    second: Amaterasu_21
+  - first:
+      213: 3641721009411924488
+    second: Amaterasu_22
+  - first:
+      213: 4434336300236867323
+    second: Amaterasu_23
+  - first:
+      213: -6682241827336595469
+    second: Amaterasu_24
+  - first:
+      213: -5704105286471275593
+    second: Amaterasu_25
+  - first:
+      213: 7491015469833585100
+    second: Amaterasu_26
+  - first:
+      213: 8481186181402265105
+    second: Amaterasu_27
+  - first:
+      213: 5104444828190131106
+    second: Amaterasu_28
+  - first:
+      213: -8023662550583635187
+    second: Amaterasu_29
+  - first:
+      213: -1168583638217865665
+    second: Amaterasu_30
+  - first:
+      213: 4207552713478041207
+    second: Amaterasu_31
+  - first:
+      213: -5279580149166276325
+    second: Amaterasu_32
+  - first:
+      213: 6267684792091916831
+    second: Amaterasu_33
+  - first:
+      213: -4208401612254484696
+    second: Amaterasu_34
+  - first:
+      213: 6363953863662340526
+    second: Amaterasu_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Amaterasu_0
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 29
+        width: 63
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846f8eb0a3d8a7ad0800000000000000
+      internalID: -2703693345835125176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_1
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 49
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14264cf3cd9f21140800000000000000
+      internalID: 4689084886404063809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_2
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 70
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d318609672baca0800000000000000
+      internalID: -6004662346134242042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_3
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 15
+        width: 76
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8813935cdf291e20800000000000000
+      internalID: 3321738823503911052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_4
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 13
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d04c07b11cee1320800000000000000
+      internalID: 2530719601458430161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_5
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 55
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 202eaa40a84190c50800000000000000
+      internalID: 6631854509296116226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_6
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 55
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0001b708d9d91af0800000000000000
+      internalID: -425069167944597489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_7
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 18
+        width: 84
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b598f93819a244f0800000000000000
+      internalID: -845927858475330123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_8
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 59
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8a4afbac539b4b0800000000000000
+      internalID: -5424245131276146503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_9
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 45
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365ad711bac403fc0800000000000000
+      internalID: -3517227011359791773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_10
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 58
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826be3af13dc2f4c0800000000000000
+      internalID: -4255113083376191960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_11
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 42
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93721e5f37769f30800000000000000
+      internalID: 4581980784940970906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_12
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 42
+        width: 71
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be970d01234e733e0800000000000000
+      internalID: -2073938199699228181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_13
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 61
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8416478749d40400800000000000000
+      internalID: 289595177293976714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_14
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 64
+        width: 7
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f562b23fd4c8d070800000000000000
+      internalID: 8131465590124733937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_15
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 27
+        width: 260
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bfb1abd8df14140800000000000000
+      internalID: 4702318271106120501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_16
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 40
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ae7c35e56efe050800000000000000
+      internalID: 5832133335275006530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_17
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 39
+        width: 40
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1068153ba7b0b3dc0800000000000000
+      internalID: -3658317650686015999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_18
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 26
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31830343fb22bdc30800000000000000
+      internalID: 4385136866784983059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_19
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 29
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3e736240fc86fc0800000000000000
+      internalID: -3501321093552544833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_20
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 49
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6e38ebc905e2c00800000000000000
+      internalID: 877727611525260973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_21
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 42
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc74794dd32c56110800000000000000
+      internalID: 1253621642108028876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_22
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 38
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8022311a6fdf98230800000000000000
+      internalID: 3641721009411924488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_23
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 51
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf60d36fe5de98d30800000000000000
+      internalID: 4434336300236867323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_24
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 48
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f7585a4678e343a0800000000000000
+      internalID: -6682241827336595469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_25
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 33
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bba37ea672f6d0b0800000000000000
+      internalID: -5704105286471275593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_26
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 32
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1036671ee65f760800000000000000
+      internalID: 7491015469833585100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_27
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 37
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1160f6095e933b570800000000000000
+      internalID: 8481186181402265105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_28
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 28
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a34ad7d681a6d640800000000000000
+      internalID: 5104444828190131106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_29
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 38
+        width: 22
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d039bd2eb6936a090800000000000000
+      internalID: -8023662550583635187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_30
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 41
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36c0b95f5b58cfe0800000000000000
+      internalID: -1168583638217865665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_31
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ee69c76ea346a30800000000000000
+      internalID: 4207552713478041207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_32
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 29
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b118db5a3d92bb6b0800000000000000
+      internalID: -5279580149166276325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_33
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 14
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ab1cc5c1a4bf650800000000000000
+      internalID: 6267684792091916831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_34
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 20
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827e36dd701c895c0800000000000000
+      internalID: -4208401612254484696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Amaterasu_35
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 16
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea98192425e415850800000000000000
+      internalID: 6363953863662340526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Amaterasu_0: -2703693345835125176
+      Amaterasu_1: 4689084886404063809
+      Amaterasu_10: -4255113083376191960
+      Amaterasu_11: 4581980784940970906
+      Amaterasu_12: -2073938199699228181
+      Amaterasu_13: 289595177293976714
+      Amaterasu_14: 8131465590124733937
+      Amaterasu_15: 4702318271106120501
+      Amaterasu_16: 5832133335275006530
+      Amaterasu_17: -3658317650686015999
+      Amaterasu_18: 4385136866784983059
+      Amaterasu_19: -3501321093552544833
+      Amaterasu_2: -6004662346134242042
+      Amaterasu_20: 877727611525260973
+      Amaterasu_21: 1253621642108028876
+      Amaterasu_22: 3641721009411924488
+      Amaterasu_23: 4434336300236867323
+      Amaterasu_24: -6682241827336595469
+      Amaterasu_25: -5704105286471275593
+      Amaterasu_26: 7491015469833585100
+      Amaterasu_27: 8481186181402265105
+      Amaterasu_28: 5104444828190131106
+      Amaterasu_29: -8023662550583635187
+      Amaterasu_3: 3321738823503911052
+      Amaterasu_30: -1168583638217865665
+      Amaterasu_31: 4207552713478041207
+      Amaterasu_32: -5279580149166276325
+      Amaterasu_33: 6267684792091916831
+      Amaterasu_34: -4208401612254484696
+      Amaterasu_35: 6363953863662340526
+      Amaterasu_4: 2530719601458430161
+      Amaterasu_5: 6631854509296116226
+      Amaterasu_6: -425069167944597489
+      Amaterasu_7: -845927858475330123
+      Amaterasu_8: -5424245131276146503
+      Amaterasu_9: -3517227011359791773
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
