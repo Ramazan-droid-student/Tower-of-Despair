@@ -44,10 +44,9 @@ namespace TeamGame.Maps
         {
             if (backgroundSprite != null)
             {
-                var renderer = GetComponent<SpriteRenderer>();
-                if (renderer == null) renderer = gameObject.AddComponent<SpriteRenderer>();
-                renderer.sprite = backgroundSprite;
-                renderer.sortingOrder = -100;
+                var art = new GameObject("Pixel map background");
+                art.transform.SetParent(transform,false);
+                art.AddComponent<SpriteRenderer>().sprite = backgroundSprite;
                 return;
             }
             const int w = 320, h = 180;
