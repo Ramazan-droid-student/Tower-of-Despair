@@ -1,0 +1,97 @@
+{
+  "provider": "Daydream",
+  "tracks": [
+    {
+      "key": null,
+      "id": "sng_Hgo6Oga302xg8W44xnMgQd",
+      "status": "done",
+      "kind": "song",
+      "position": null,
+      "prompt": "Energetic original anime action RPG instrumental. Driving rock drums, electric bass and guitar riffs, soaring strings, taiko accents. Heroic melodic development across 90 seconds, varied phrases, no short repetitive beeping. Comfortable beneath gameplay effects, balanced mix, no piercing leads or loud stingers. No vocals. Seamless loop.",
+      "title": null,
+      "duration": 90,
+      "bpm": 132,
+      "loop": true,
+      "seed": 220224110,
+      "variations": 1,
+      "error": null,
+      "takes": [
+        {
+          "n": 1,
+          "seed": 220224110,
+          "duration": 90.91,
+          "shape": {
+            "fullness": 0.72,
+            "starts": "full",
+            "ends": "full",
+            "arc": "steady"
+          },
+          "mp3_url": "https://gen.daydream.live/v1/songs/sng_Hgo6Oga302xg8W44xnMgQd/1.mp3",
+          "wav_url": "https://gen.daydream.live/v1/songs/sng_Hgo6Oga302xg8W44xnMgQd/1.wav",
+          "stems_ready": true,
+          "stems": {
+            "drums": "https://gen.daydream.live/v1/songs/sng_Hgo6Oga302xg8W44xnMgQd/1/drums.flac",
+            "bass": "https://gen.daydream.live/v1/songs/sng_Hgo6Oga302xg8W44xnMgQd/1/bass.flac",
+            "guitar": "https://gen.daydream.live/v1/songs/sng_Hgo6Oga302xg8W44xnMgQd/1/guitar.flac",
+            "keys": "https://gen.daydream.live/v1/songs/sng_Hgo6Oga302xg8W44xnMgQd/1/keys.flac",
+            "other": "https://gen.daydream.live/v1/songs/sng_Hgo6Oga302xg8W44xnMgQd/1/other.flac"
+          },
+          "muted": [
+            "keys"
+          ]
+        }
+      ],
+      "parts": [],
+      "asset": "AnimeBattle.mp3"
+    },
+    {
+      "key": null,
+      "id": "sng_2FG7XorkmuFw0R90Q0mL7a",
+      "status": "done",
+      "kind": "song",
+      "position": null,
+      "prompt": "Energetic original anime pirate adventure instrumental. Live drums, electric bass, adventurous fiddle, acoustic guitar and brass. Bold playful seafaring heroism, evolving melody and varied phrases over 90 seconds. Balanced beneath battle effects, no piercing synth or loud stingers, no vocals. Seamless loop.",
+      "title": null,
+      "duration": 90,
+      "bpm": 126,
+      "loop": true,
+      "seed": 177561040,
+      "variations": 1,
+      "error": null,
+      "takes": [
+        {
+          "n": 1,
+          "seed": 177561040,
+          "duration": 89.52,
+          "shape": {
+            "fullness": 0.58,
+            "starts": "full",
+            "ends": "full",
+            "arc": "steady"
+          },
+          "mp3_url": "https://gen.daydream.live/v1/songs/sng_2FG7XorkmuFw0R90Q0mL7a/1.mp3",
+          "wav_url": "https://gen.daydream.live/v1/songs/sng_2FG7XorkmuFw0R90Q0mL7a/1.wav",
+          "stems_ready": true,
+          "stems": {
+            "drums": "https://gen.daydream.live/v1/songs/sng_2FG7XorkmuFw0R90Q0mL7a/1/drums.flac",
+            "bass": "https://gen.daydream.live/v1/songs/sng_2FG7XorkmuFw0R90Q0mL7a/1/bass.flac",
+            "guitar": "https://gen.daydream.live/v1/songs/sng_2FG7XorkmuFw0R90Q0mL7a/1/guitar.flac",
+            "keys": "https://gen.daydream.live/v1/songs/sng_2FG7XorkmuFw0R90Q0mL7a/1/keys.flac",
+            "other": "https://gen.daydream.live/v1/songs/sng_2FG7XorkmuFw0R90Q0mL7a/1/other.flac"
+          },
+          "muted": [
+            "keys"
+          ]
+        }
+      ],
+      "parts": [],
+      "asset": "PirateAdventure.mp3"
+    }
+  ],
+  "worlds": {
+    "LeafVillage": "AnimeBattle",
+    "PirateIsland": "PirateAdventure",
+    "SoulCity": "AnimeBattle"
+  },
+  "notes": "Original instrumental level music. Boss themes/voice clips unchanged."
+}

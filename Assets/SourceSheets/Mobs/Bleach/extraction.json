@@ -1,0 +1,74 @@
+[
+  {
+    "universe": "OnePiece",
+    "role": "FootSoldier",
+    "source": "piratesmobile",
+    "row": [
+      170,
+      151,
+      338,
+      218
+    ],
+    "frames": 4
+  },
+  {
+    "universe": "OnePiece",
+    "role": "Scout",
+    "source": "swordpirate",
+    "row": [
+      0,
+      59,
+      254,
+      112
+    ],
+    "frames": 6
+  },
+  {
+    "universe": "OnePiece",
+    "role": "Heavy",
+    "source": "piratesmobile",
+    "row": [
+      550,
+      165,
+      749,
+      225
+    ],
+    "frames": 4
+  },
+  {
+    "universe": "Bleach",
+    "role": "FootSoldier",
+    "source": "hollow3",
+    "row": [
+      0,
+      242,
+      465,
+      289
+    ],
+    "frames": 6
+  },
+  {
+    "universe": "Bleach",
+    "role": "Scout",
+    "source": "jibakurai",
+    "row": [
+      0,
+      299,
+      404,
+      405
+    ],
+    "frames": 5
+  },
+  {
+    "universe": "Bleach",
+    "role": "Heavy",
+    "source": "menos",
+    "row": [
+      0,
+      626,
+      1080,
+      784
+    ],
+    "frames": 9
+  }
+]

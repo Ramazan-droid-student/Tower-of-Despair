@@ -1,0 +1,678 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28b4ed2eb3f38634e96de3fea9962996, type: 3}
+  m_Name: Campaign
+  m_EditorClassIdentifier: Assembly-CSharp::CampaignDefinition
+  worlds:
+  - theme: 0
+    levels:
+    - title: "\u041F\u0435\u0440\u0432\u044B\u0439 \u0440\u0443\u0431\u0435\u0436"
+      description: "\u041E\u0431\u044B\u0447\u043D\u044B\u0435 \u0432\u0440\u0430\u0433\u0438. \u0412 \u043A\u043E\u043D\u0446\u0435 \u2014 \u0431\u0440\u043E\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435 \u043F\u043E\u0434\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u0435."
+      lives: 5
+      gold: 215
+      killReward: 11
+      preparation: 5
+      bossHealth: 1980
+      bossSpeed: 0.532
+      bossBaseDamage: 5
+      shieldPoints: 600
+      armorReduction: 0.35
+      threadSlow: 0.35
+      threadTargets: 4
+      cloneCount: 2
+      cloneLifetime: 8
+      cloneRespawn: 3
+      waves:
+      - title: "\u0420\u0430\u0437\u0432\u0435\u0434\u043A\u0430"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 4
+          health: 106
+          speed: 1.035
+          interval: 1.5
+          startDelay: 0
+      - title: "\u041E\u0441\u043D\u043E\u0432\u043D\u043E\u0439 \u043E\u0442\u0440\u044F\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 106
+          speed: 1.035
+          interval: 1.2
+          startDelay: 0
+      - title: "\u041F\u043E\u0434\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u0435"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 4
+          health: 106
+          speed: 1.035
+          interval: 1.2
+          startDelay: 0
+        - role: 2
+          count: 2
+          health: 264
+          speed: 0.675
+          interval: 1.8
+          startDelay: 5
+    - title: "\u041D\u0430\u0440\u0430\u0441\u0442\u0430\u044E\u0449\u0430\u044F \u0443\u0433\u0440\u043E\u0437\u0430"
+      description: "\u0422\u0435\u043C\u043F \u0440\u0430\u0441\u0442\u0451\u0442. \u0421 \u0441\u0435\u0440\u0435\u0434\u0438\u043D\u044B \u043D\u0430\u0441\u0442\u0443\u043F\u0430\u044E\u0442 \u0431\u044B\u0441\u0442\u0440\u044B\u0435 \u0431\u043E\u0439\u0446\u044B."
+      lives: 5
+      gold: 235
+      killReward: 12
+      preparation: 5
+      bossHealth: 1980
+      bossSpeed: 0.532
+      bossBaseDamage: 5
+      shieldPoints: 600
+      armorReduction: 0.35
+      threadSlow: 0.35
+      threadTargets: 4
+      cloneCount: 2
+      cloneLifetime: 8
+      cloneRespawn: 3
+      waves:
+      - title: "\u041D\u0430\u0442\u0438\u0441\u043A"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 7
+          health: 120
+          speed: 1.035
+          interval: 0.95
+          startDelay: 0
+      - title: "\u0411\u044B\u0441\u0442\u0440\u044B\u0439 \u0444\u043B\u0430\u043D\u0433"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 5
+          health: 120
+          speed: 1.035
+          interval: 0.85
+          startDelay: 0
+        - role: 1
+          count: 4
+          health: 68
+          speed: 1.665
+          interval: 0.65
+          startDelay: 2.5
+      - title: "\u041F\u043E\u0433\u043E\u043D\u044F"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 120
+          speed: 1.035
+          interval: 0.7
+          startDelay: 0
+        - role: 1
+          count: 5
+          health: 68
+          speed: 1.665
+          interval: 0.55
+          startDelay: 1.5
+      - title: "\u041F\u0440\u043E\u0440\u044B\u0432"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 120
+          speed: 1.035
+          interval: 0.65
+          startDelay: 0
+        - role: 1
+          count: 6
+          health: 68
+          speed: 1.665
+          interval: 0.5
+          startDelay: 1
+        - role: 2
+          count: 3
+          health: 300
+          speed: 0.675
+          interval: 1.2
+          startDelay: 4
+    - title: "\u041F\u0440\u0438\u0431\u044B\u0442\u0438\u0435 \u0431\u043E\u0441\u0441\u0430"
+      description: "\u041E\u0441\u0442\u0430\u043D\u043E\u0432\u0438 \u043E\u0442\u0440\u044F\u0434\u044B \u0432\u0440\u0430\u0433\u043E\u0432. \u0411\u043E\u0441\u0441 \u0432\u044B\u0439\u0434\u0435\u0442 \u0441 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u043C \u043F\u043E\u0434\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u0435\u043C."
+      lives: 5
+      gold: 400
+      killReward: 15
+      preparation: 5
+      bossHealth: 1980
+      bossSpeed: 0.532
+      bossBaseDamage: 5
+      shieldPoints: 600
+      armorReduction: 0.35
+      threadSlow: 0.35
+      threadTargets: 4
+      cloneCount: 2
+      cloneLifetime: 8
+      cloneRespawn: 3
+      waves:
+      - title: "\u0410\u0432\u0430\u043D\u0433\u0430\u0440\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 8
+          health: 96
+          speed: 1.035
+          interval: 0.9
+          startDelay: 0
+      - title: "\u041E\u0431\u0445\u043E\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 7
+          health: 96
+          speed: 1.035
+          interval: 0.75
+          startDelay: 0
+        - role: 1
+          count: 4
+          health: 54
+          speed: 1.665
+          interval: 0.6
+          startDelay: 2
+      - title: "\u0411\u0440\u043E\u043D\u044F"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 96
+          speed: 1.035
+          interval: 0.7
+          startDelay: 0
+        - role: 2
+          count: 4
+          health: 240
+          speed: 0.675
+          interval: 1.1
+          startDelay: 3
+      - title: "\u0414\u0430\u0432\u043B\u0435\u043D\u0438\u0435"
+        breakAfter: 3
+        groups:
+        - role: 1
+          count: 6
+          health: 54
+          speed: 1.665
+          interval: 0.55
+          startDelay: 0
+        - role: 2
+          count: 3
+          health: 240
+          speed: 0.675
+          interval: 1.1
+          startDelay: 2
+      - title: "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u043E\u0442\u0440\u044F\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 8
+          health: 96
+          speed: 1.035
+          interval: 0.85
+          startDelay: 0
+        - role: 2
+          count: 3
+          health: 240
+          speed: 0.675
+          interval: 1.1
+          startDelay: 4.5
+        - role: 3
+          count: 1
+          health: 0
+          speed: 0
+          interval: 1
+          startDelay: 5.2
+  - theme: 1
+    levels:
+    - title: "\u041F\u0435\u0440\u0432\u044B\u0439 \u0440\u0443\u0431\u0435\u0436"
+      description: "\u041E\u0431\u044B\u0447\u043D\u044B\u0435 \u0432\u0440\u0430\u0433\u0438. \u0412 \u043A\u043E\u043D\u0446\u0435 \u2014 \u0431\u0440\u043E\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435 \u043F\u043E\u0434\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u0435."
+      lives: 5
+      gold: 215
+      killReward: 11
+      preparation: 5
+      bossHealth: 1800
+      bossSpeed: 0.644
+      bossBaseDamage: 5
+      shieldPoints: 600
+      armorReduction: 0.35
+      threadSlow: 0.35
+      threadTargets: 4
+      cloneCount: 2
+      cloneLifetime: 8
+      cloneRespawn: 3
+      waves:
+      - title: "\u0420\u0430\u0437\u0432\u0435\u0434\u043A\u0430"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 4
+          health: 106
+          speed: 1.035
+          interval: 1.5
+          startDelay: 0
+      - title: "\u041E\u0441\u043D\u043E\u0432\u043D\u043E\u0439 \u043E\u0442\u0440\u044F\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 106
+          speed: 1.035
+          interval: 1.2
+          startDelay: 0
+      - title: "\u041F\u043E\u0434\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u0435"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 4
+          health: 106
+          speed: 1.035
+          interval: 1.2
+          startDelay: 0
+        - role: 2
+          count: 2
+          health: 264
+          speed: 0.675
+          interval: 1.8
+          startDelay: 5
+    - title: "\u041D\u0430\u0440\u0430\u0441\u0442\u0430\u044E\u0449\u0430\u044F \u0443\u0433\u0440\u043E\u0437\u0430"
+      description: "\u0422\u0435\u043C\u043F \u0440\u0430\u0441\u0442\u0451\u0442. \u0421 \u0441\u0435\u0440\u0435\u0434\u0438\u043D\u044B \u043D\u0430\u0441\u0442\u0443\u043F\u0430\u044E\u0442 \u0431\u044B\u0441\u0442\u0440\u044B\u0435 \u0431\u043E\u0439\u0446\u044B."
+      lives: 5
+      gold: 260
+      killReward: 14
+      preparation: 5
+      bossHealth: 1800
+      bossSpeed: 0.644
+      bossBaseDamage: 5
+      shieldPoints: 600
+      armorReduction: 0.35
+      threadSlow: 0.35
+      threadTargets: 4
+      cloneCount: 2
+      cloneLifetime: 8
+      cloneRespawn: 3
+      waves:
+      - title: "\u041D\u0430\u0442\u0438\u0441\u043A"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 7
+          health: 144
+          speed: 1.035
+          interval: 0.95
+          startDelay: 0
+      - title: "\u0411\u044B\u0441\u0442\u0440\u044B\u0439 \u0444\u043B\u0430\u043D\u0433"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 5
+          health: 144
+          speed: 1.035
+          interval: 0.85
+          startDelay: 0
+        - role: 1
+          count: 4
+          health: 81
+          speed: 1.665
+          interval: 0.65
+          startDelay: 2.5
+      - title: "\u041F\u043E\u0433\u043E\u043D\u044F"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 144
+          speed: 1.035
+          interval: 0.7
+          startDelay: 0
+        - role: 1
+          count: 5
+          health: 81
+          speed: 1.665
+          interval: 0.55
+          startDelay: 1.5
+      - title: "\u041F\u0440\u043E\u0440\u044B\u0432"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 144
+          speed: 1.035
+          interval: 0.65
+          startDelay: 0
+        - role: 1
+          count: 6
+          health: 81
+          speed: 1.665
+          interval: 0.5
+          startDelay: 1
+        - role: 2
+          count: 3
+          health: 360
+          speed: 0.675
+          interval: 1.2
+          startDelay: 4
+    - title: "\u041F\u0440\u0438\u0431\u044B\u0442\u0438\u0435 \u0431\u043E\u0441\u0441\u0430"
+      description: "\u041E\u0441\u0442\u0430\u043D\u043E\u0432\u0438 \u043E\u0442\u0440\u044F\u0434\u044B \u0432\u0440\u0430\u0433\u043E\u0432. \u0411\u043E\u0441\u0441 \u0432\u044B\u0439\u0434\u0435\u0442 \u0441 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u043C \u043F\u043E\u0434\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u0435\u043C."
+      lives: 5
+      gold: 350
+      killReward: 14
+      preparation: 5
+      bossHealth: 1800
+      bossSpeed: 0.644
+      bossBaseDamage: 5
+      shieldPoints: 600
+      armorReduction: 0.35
+      threadSlow: 0.35
+      threadTargets: 4
+      cloneCount: 2
+      cloneLifetime: 8
+      cloneRespawn: 3
+      waves:
+      - title: "\u0410\u0432\u0430\u043D\u0433\u0430\u0440\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 8
+          health: 101
+          speed: 1.035
+          interval: 0.9
+          startDelay: 0
+      - title: "\u041E\u0431\u0445\u043E\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 7
+          health: 101
+          speed: 1.035
+          interval: 0.75
+          startDelay: 0
+        - role: 1
+          count: 4
+          health: 57
+          speed: 1.665
+          interval: 0.6
+          startDelay: 2
+      - title: "\u0411\u0440\u043E\u043D\u044F"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 101
+          speed: 1.035
+          interval: 0.7
+          startDelay: 0
+        - role: 2
+          count: 4
+          health: 252
+          speed: 0.675
+          interval: 1.1
+          startDelay: 3
+      - title: "\u0414\u0430\u0432\u043B\u0435\u043D\u0438\u0435"
+        breakAfter: 3
+        groups:
+        - role: 1
+          count: 6
+          health: 57
+          speed: 1.665
+          interval: 0.55
+          startDelay: 0
+        - role: 2
+          count: 3
+          health: 252
+          speed: 0.675
+          interval: 1.1
+          startDelay: 2
+      - title: "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u043E\u0442\u0440\u044F\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 8
+          health: 101
+          speed: 1.035
+          interval: 0.85
+          startDelay: 0
+        - role: 2
+          count: 3
+          health: 252
+          speed: 0.675
+          interval: 1.1
+          startDelay: 4.5
+        - role: 3
+          count: 1
+          health: 0
+          speed: 0
+          interval: 1
+          startDelay: 5.2
+  - theme: 2
+    levels:
+    - title: "\u041F\u0435\u0440\u0432\u044B\u0439 \u0440\u0443\u0431\u0435\u0436"
+      description: "\u041E\u0431\u044B\u0447\u043D\u044B\u0435 \u0432\u0440\u0430\u0433\u0438. \u0412 \u043A\u043E\u043D\u0446\u0435 \u2014 \u0431\u0440\u043E\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435 \u043F\u043E\u0434\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u0435."
+      lives: 5
+      gold: 215
+      killReward: 11
+      preparation: 5
+      bossHealth: 2420
+      bossSpeed: 0.448
+      bossBaseDamage: 5
+      shieldPoints: 600
+      armorReduction: 0.35
+      threadSlow: 0.35
+      threadTargets: 4
+      cloneCount: 2
+      cloneLifetime: 8
+      cloneRespawn: 3
+      waves:
+      - title: "\u0420\u0430\u0437\u0432\u0435\u0434\u043A\u0430"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 4
+          health: 106
+          speed: 1.035
+          interval: 1.5
+          startDelay: 0
+      - title: "\u041E\u0441\u043D\u043E\u0432\u043D\u043E\u0439 \u043E\u0442\u0440\u044F\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 106
+          speed: 1.035
+          interval: 1.2
+          startDelay: 0
+      - title: "\u041F\u043E\u0434\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u0435"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 4
+          health: 106
+          speed: 1.035
+          interval: 1.2
+          startDelay: 0
+        - role: 2
+          count: 2
+          health: 264
+          speed: 0.675
+          interval: 1.8
+          startDelay: 5
+    - title: "\u041D\u0430\u0440\u0430\u0441\u0442\u0430\u044E\u0449\u0430\u044F \u0443\u0433\u0440\u043E\u0437\u0430"
+      description: "\u0422\u0435\u043C\u043F \u0440\u0430\u0441\u0442\u0451\u0442. \u0421 \u0441\u0435\u0440\u0435\u0434\u0438\u043D\u044B \u043D\u0430\u0441\u0442\u0443\u043F\u0430\u044E\u0442 \u0431\u044B\u0441\u0442\u0440\u044B\u0435 \u0431\u043E\u0439\u0446\u044B."
+      lives: 5
+      gold: 260
+      killReward: 14
+      preparation: 5
+      bossHealth: 2420
+      bossSpeed: 0.448
+      bossBaseDamage: 5
+      shieldPoints: 600
+      armorReduction: 0.35
+      threadSlow: 0.35
+      threadTargets: 4
+      cloneCount: 2
+      cloneLifetime: 8
+      cloneRespawn: 3
+      waves:
+      - title: "\u041D\u0430\u0442\u0438\u0441\u043A"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 7
+          health: 144
+          speed: 1.035
+          interval: 0.95
+          startDelay: 0
+      - title: "\u0411\u044B\u0441\u0442\u0440\u044B\u0439 \u0444\u043B\u0430\u043D\u0433"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 5
+          health: 144
+          speed: 1.035
+          interval: 0.85
+          startDelay: 0
+        - role: 1
+          count: 4
+          health: 81
+          speed: 1.665
+          interval: 0.65
+          startDelay: 2.5
+      - title: "\u041F\u043E\u0433\u043E\u043D\u044F"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 144
+          speed: 1.035
+          interval: 0.7
+          startDelay: 0
+        - role: 1
+          count: 5
+          health: 81
+          speed: 1.665
+          interval: 0.55
+          startDelay: 1.5
+      - title: "\u041F\u0440\u043E\u0440\u044B\u0432"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 144
+          speed: 1.035
+          interval: 0.65
+          startDelay: 0
+        - role: 1
+          count: 6
+          health: 81
+          speed: 1.665
+          interval: 0.5
+          startDelay: 1
+        - role: 2
+          count: 3
+          health: 360
+          speed: 0.675
+          interval: 1.2
+          startDelay: 4
+    - title: "\u041F\u0440\u0438\u0431\u044B\u0442\u0438\u0435 \u0431\u043E\u0441\u0441\u0430"
+      description: "\u041E\u0441\u0442\u0430\u043D\u043E\u0432\u0438 \u043E\u0442\u0440\u044F\u0434\u044B \u0432\u0440\u0430\u0433\u043E\u0432. \u0411\u043E\u0441\u0441 \u0432\u044B\u0439\u0434\u0435\u0442 \u0441 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u043C \u043F\u043E\u0434\u043A\u0440\u0435\u043F\u043B\u0435\u043D\u0438\u0435\u043C."
+      lives: 5
+      gold: 380
+      killReward: 15
+      preparation: 5
+      bossHealth: 2420
+      bossSpeed: 0.448
+      bossBaseDamage: 5
+      shieldPoints: 600
+      armorReduction: 0.35
+      threadSlow: 0.35
+      threadTargets: 4
+      cloneCount: 2
+      cloneLifetime: 8
+      cloneRespawn: 3
+      waves:
+      - title: "\u0410\u0432\u0430\u043D\u0433\u0430\u0440\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 8
+          health: 96
+          speed: 1.035
+          interval: 0.9
+          startDelay: 0
+      - title: "\u041E\u0431\u0445\u043E\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 7
+          health: 96
+          speed: 1.035
+          interval: 0.75
+          startDelay: 0
+        - role: 1
+          count: 4
+          health: 54
+          speed: 1.665
+          interval: 0.6
+          startDelay: 2
+      - title: "\u0411\u0440\u043E\u043D\u044F"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 6
+          health: 96
+          speed: 1.035
+          interval: 0.7
+          startDelay: 0
+        - role: 2
+          count: 4
+          health: 240
+          speed: 0.675
+          interval: 1.1
+          startDelay: 3
+      - title: "\u0414\u0430\u0432\u043B\u0435\u043D\u0438\u0435"
+        breakAfter: 3
+        groups:
+        - role: 1
+          count: 6
+          health: 54
+          speed: 1.665
+          interval: 0.55
+          startDelay: 0
+        - role: 2
+          count: 3
+          health: 240
+          speed: 0.675
+          interval: 1.1
+          startDelay: 2
+      - title: "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u043E\u0442\u0440\u044F\u0434"
+        breakAfter: 3
+        groups:
+        - role: 0
+          count: 8
+          health: 96
+          speed: 1.035
+          interval: 0.85
+          startDelay: 0
+        - role: 2
+          count: 3
+          health: 240
+          speed: 0.675
+          interval: 1.1
+          startDelay: 4.5
+        - role: 3
+          count: 1
+          health: 0
+          speed: 0
+          interval: 1
+          startDelay: 5.2

@@ -1,0 +1,13 @@
+{
+  "id": "Madara",
+  "kind": 0,
+  "title": "Сусаноо",
+  "cooldown": 12,
+  "duration": 4,
+  "warningDuration": 0.65,
+  "castDuration": 0.55,
+  "firstDelay": 3,
+  "shieldPoints": 600,
+  "slowMultiplier": 0.35,
+  "triggerHealthFraction": 0.5
+}

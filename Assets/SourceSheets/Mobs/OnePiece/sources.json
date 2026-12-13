@@ -1,0 +1,60 @@
+{
+  "hollow3": {
+    "page": "https://spritedatabase.net/file/11703",
+    "file": "https://spritedatabase.net/files/ds/1717/Sprite/Hollow3.png",
+    "size": [
+      867,
+      566
+    ]
+  },
+  "jibakurai": {
+    "page": "https://spritedatabase.net/file/11736",
+    "file": "https://spritedatabase.net/files/ds/1717/Sprite/Jibakurai.png",
+    "size": [
+      626,
+      704
+    ]
+  },
+  "menos": {
+    "page": "https://spritedatabase.net/file/611",
+    "file": "https://spritedatabase.net/files/ds/3/Sprite/Bleach2-MenosGrande.png",
+    "size": [
+      1239,
+      3617
+    ]
+  },
+  "pirate": {
+    "page": "https://spritedatabase.net/file/4036",
+    "file": "https://spritedatabase.net/files/gba/1089/Sprite/KnifePirate.gif",
+    "size": [
+      233,
+      617
+    ]
+  },
+  "marine": {
+    "page": "https://spritedatabase.net/file/4038",
+    "file": "https://spritedatabase.net/files/gba/1089/Sprite/MarineSword.gif",
+    "size": [
+      300,
+      450
+    ]
+  },
+  "fishman": {
+    "page": "https://spritedatabase.net/file/4042",
+    "file": "https://spritedatabase.net/files/gba/1089/Sprite/FatMerman.gif",
+    "size": [
+      194,
+      216
+    ]
+  },
+  "swordpirate": {
+    "page": "https://spritedatabase.net/file/4034",
+    "file": "https://spritedatabase.net/files/gba/1089/Sprite/SwdPirates.gif",
+    "credit": "Croix"
+  },
+  "piratesmobile": {
+    "page": "https://spritedatabase.net/file/17902",
+    "file": "https://spritedatabase.net/files/mobile/2532/Sprite/Pirates.png",
+    "credit": "Dimps / Grim"
+  }
+}

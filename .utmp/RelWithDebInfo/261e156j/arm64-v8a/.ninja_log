@@ -1,0 +1,12 @@
+# ninja log v5
+242	1315	8188764007739859	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	bf29e37f7e19b936
+1319	2670	8188764021261695	C:/Users/User/Documents/Codex/2026-12-11/help-me-restore-my-handwrytten-automated/outputs/Tower of Desire/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/261e156j/obj/arm64-v8a/libswappywrapper.so	f130296cf2bfcd85
+30	4234	8188764038049021	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	ac340bc2301681d7
+51	4378	8188764039396581	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	ce517395398da81
+122	4383	8188764039396581	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	d12a39bed4b4b7ac
+100	4421	8188764040137634	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	30b352fdd008fcb9
+198	4656	8188764042459177	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	d4849fedc52396be
+221	4732	8188764043266262	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	234f7d165e03c80b
+73	4838	8188764044361377	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	ecb95005fc357c06
+6	5120	8188764047138253	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	f2b97e83d0e33b09
+5120	5305	8188764049031111	C:/Users/User/Documents/Codex/2026-12-11/help-me-restore-my-handwrytten-automated/outputs/Tower of Desire/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/261e156j/obj/arm64-v8a/libgame.so	5bcdeae6f8dd0a0f

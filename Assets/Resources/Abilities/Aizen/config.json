@@ -1,0 +1,13 @@
+{
+  "id": "Aizen",
+  "kind": 2,
+  "title": "Кёка Суйгэцу",
+  "cooldown": 13,
+  "duration": 4,
+  "warningDuration": 0.65,
+  "castDuration": 0.5,
+  "firstDelay": 5,
+  "shieldPoints": 0,
+  "slowMultiplier": 0.35,
+  "triggerHealthFraction": 0.5
+}

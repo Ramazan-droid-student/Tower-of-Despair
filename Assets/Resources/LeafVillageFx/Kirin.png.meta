@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: 8b6cfadb381d6964bbd3a79e7f9cd0c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4765629261242282511
+    second: Kirin_0
+  - first:
+      213: 9173761637396727647
+    second: Kirin_1
+  - first:
+      213: -5190804577103934005
+    second: Kirin_2
+  - first:
+      213: -5043160936317605957
+    second: Kirin_3
+  - first:
+      213: 4641886999581250230
+    second: Kirin_4
+  - first:
+      213: -5032190827831363077
+    second: Kirin_5
+  - first:
+      213: -4402394596561471652
+    second: Kirin_6
+  - first:
+      213: 216237091420892298
+    second: Kirin_7
+  - first:
+      213: -6922640740012009571
+    second: Kirin_8
+  - first:
+      213: -3838993600451733832
+    second: Kirin_9
+  - first:
+      213: -1958096684353562119
+    second: Kirin_10
+  - first:
+      213: -5220261150130248229
+    second: Kirin_11
+  - first:
+      213: 6275556084289553874
+    second: Kirin_12
+  - first:
+      213: -732568453778567773
+    second: Kirin_13
+  - first:
+      213: 6432059437314575622
+    second: Kirin_14
+  - first:
+      213: 6777937705926640655
+    second: Kirin_15
+  - first:
+      213: -9123973392434458833
+    second: Kirin_16
+  - first:
+      213: 5174327663526869521
+    second: Kirin_17
+  - first:
+      213: 7677880934959569886
+    second: Kirin_18
+  - first:
+      213: -6491711451693610811
+    second: Kirin_19
+  - first:
+      213: 5621714583187061126
+    second: Kirin_20
+  - first:
+      213: 1730003393544034987
+    second: Kirin_21
+  - first:
+      213: -6177184783987857996
+    second: Kirin_22
+  - first:
+      213: 4121579899933546130
+    second: Kirin_23
+  - first:
+      213: 1415566664681719490
+    second: Kirin_24
+  - first:
+      213: -2673279239175343300
+    second: Kirin_25
+  - first:
+      213: 5255490480166088817
+    second: Kirin_26
+  - first:
+      213: 7856750640243123607
+    second: Kirin_27
+  - first:
+      213: 5690816587344111875
+    second: Kirin_28
+  - first:
+      213: 7999282618106059915
+    second: Kirin_29
+  - first:
+      213: -3979881649863323361
+    second: Kirin_30
+  - first:
+      213: 391482430045638544
+    second: Kirin_31
+  - first:
+      213: -8756806965011102601
+    second: Kirin_32
+  - first:
+      213: 3309622777006720079
+    second: Kirin_33
+  - first:
+      213: 3453745806784399686
+    second: Kirin_34
+  - first:
+      213: -4775698183310983390
+    second: Kirin_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Kirin_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 9
+        width: 25
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02bd8f409ae22240800000000000000
+      internalID: 4765629261242282511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_1
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 39
+        width: 26
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f574323ca9fbf4f70800000000000000
+      internalID: 9173761637396727647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_2
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 9
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd8f3b3dbe86f7b0800000000000000
+      internalID: -5190804577103934005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_3
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 6
+        width: 45
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7a9a529d7130ab0800000000000000
+      internalID: -5043160936317605957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_4
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 8
+        width: 66
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b25b81e1ab4b6040800000000000000
+      internalID: 4641886999581250230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_5
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 8
+        width: 82
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9f1219a111a2ab0800000000000000
+      internalID: -5032190827831363077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_6
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 6
+        width: 62
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57bad6707d87e2c0800000000000000
+      internalID: -4402394596561471652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_7
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 8
+        width: 63
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ce76d2d7a300300800000000000000
+      internalID: 216237091420892298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_8
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 8
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97dfe7bce6ddef90800000000000000
+      internalID: -6922640740012009571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_9
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 11
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6931609a729bac0800000000000000
+      internalID: -3838993600451733832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_10
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 7
+        width: 65
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f95c35a07173d4e0800000000000000
+      internalID: -1958096684353562119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_11
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 8
+        width: 91
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5e6bf5428ed87b0800000000000000
+      internalID: -5220261150130248229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_12
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 28
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5ce146201471750800000000000000
+      internalID: 6275556084289553874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_13
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 8
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad0fd26fd465d5f0800000000000000
+      internalID: -732568453778567773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_14
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 36
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d855fcaf3434950800000000000000
+      internalID: 6432059437314575622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_15
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 11
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04cb77be62101e50800000000000000
+      internalID: 6777937705926640655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_16
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 28
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f04db5a82216180800000000000000
+      internalID: -9123973392434458833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_17
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 8
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11afeff5897eec740800000000000000
+      internalID: 5174327663526869521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_18
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 38
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb520cf7005d8a60800000000000000
+      internalID: 7677880934959569886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_19
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 27
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8877944dec8e5a0800000000000000
+      internalID: -6491711451693610811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_20
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 11
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6897f77d0a7540e40800000000000000
+      internalID: 5621714583187061126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_21
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa9964abe4320810800000000000000
+      internalID: 1730003393544034987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_22
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 21
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5a476ca2b364aa0800000000000000
+      internalID: -6177184783987857996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_23
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 8
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296dde8f41bc23930800000000000000
+      internalID: 4121579899933546130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_24
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 36
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c60d3ca16a15a310800000000000000
+      internalID: 1415566664681719490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_25
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 40
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33f68312ba96ead0800000000000000
+      internalID: -2673279239175343300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_26
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 29
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1703fb63fb04fe840800000000000000
+      internalID: 5255490480166088817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_27
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 11
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795a3889419c80d60800000000000000
+      internalID: 7856750640243123607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_28
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 24
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309eb82f887d9fe40800000000000000
+      internalID: 5690816587344111875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_29
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 8
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c1b2eb829230f60800000000000000
+      internalID: 7999282618106059915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_30
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 29
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f111dcbc9be94c8c0800000000000000
+      internalID: -3979881649863323361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_31
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 11
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f4daa2233de6500800000000000000
+      internalID: 391482430045638544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_32
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 8
+        width: 56
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774c8dbf572997680800000000000000
+      internalID: -8756806965011102601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_33
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 12
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44070c61642eed20800000000000000
+      internalID: 3309622777006720079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_34
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 8
+        width: 55
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64901e5338b2eef20800000000000000
+      internalID: 3453745806784399686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Kirin_35
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 12
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f35451ecf49bdb0800000000000000
+      internalID: -4775698183310983390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Kirin_0: 4765629261242282511
+      Kirin_1: 9173761637396727647
+      Kirin_10: -1958096684353562119
+      Kirin_11: -5220261150130248229
+      Kirin_12: 6275556084289553874
+      Kirin_13: -732568453778567773
+      Kirin_14: 6432059437314575622
+      Kirin_15: 6777937705926640655
+      Kirin_16: -9123973392434458833
+      Kirin_17: 5174327663526869521
+      Kirin_18: 7677880934959569886
+      Kirin_19: -6491711451693610811
+      Kirin_2: -5190804577103934005
+      Kirin_20: 5621714583187061126
+      Kirin_21: 1730003393544034987
+      Kirin_22: -6177184783987857996
+      Kirin_23: 4121579899933546130
+      Kirin_24: 1415566664681719490
+      Kirin_25: -2673279239175343300
+      Kirin_26: 5255490480166088817
+      Kirin_27: 7856750640243123607
+      Kirin_28: 5690816587344111875
+      Kirin_29: 7999282618106059915
+      Kirin_3: -5043160936317605957
+      Kirin_30: -3979881649863323361
+      Kirin_31: 391482430045638544
+      Kirin_32: -8756806965011102601
+      Kirin_33: 3309622777006720079
+      Kirin_34: 3453745806784399686
+      Kirin_35: -4775698183310983390
+      Kirin_4: 4641886999581250230
+      Kirin_5: -5032190827831363077
+      Kirin_6: -4402394596561471652
+      Kirin_7: 216237091420892298
+      Kirin_8: -6922640740012009571
+      Kirin_9: -3838993600451733832
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

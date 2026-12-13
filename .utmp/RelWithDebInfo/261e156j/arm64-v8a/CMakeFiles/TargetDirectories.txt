@@ -1,0 +1,8 @@
+C:/Users/User/Documents/Codex/2026-12-11/help-me-restore-my-handwrytten-automated/outputs/Tower of Desire/.utmp/RelWithDebInfo/261e156j/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/User/Documents/Codex/2026-12-11/help-me-restore-my-handwrytten-automated/outputs/Tower of Desire/.utmp/RelWithDebInfo/261e156j/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/User/Documents/Codex/2026-12-11/help-me-restore-my-handwrytten-automated/outputs/Tower of Desire/.utmp/RelWithDebInfo/261e156j/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/User/Documents/Codex/2026-12-11/help-me-restore-my-handwrytten-automated/outputs/Tower of Desire/.utmp/RelWithDebInfo/261e156j/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/User/Documents/Codex/2026-12-11/help-me-restore-my-handwrytten-automated/outputs/Tower of Desire/.utmp/RelWithDebInfo/261e156j/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
+C:/Users/User/Documents/Codex/2026-12-11/help-me-restore-my-handwrytten-automated/outputs/Tower of Desire/.utmp/RelWithDebInfo/261e156j/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+C:/Users/User/Documents/Codex/2026-12-11/help-me-restore-my-handwrytten-automated/outputs/Tower of Desire/.utmp/RelWithDebInfo/261e156j/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+C:/Users/User/Documents/Codex/2026-12-11/help-me-restore-my-handwrytten-automated/outputs/Tower of Desire/.utmp/RelWithDebInfo/261e156j/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir

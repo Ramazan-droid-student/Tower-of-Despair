@@ -1,0 +1,7 @@
+Generated with the built-in image_gen tool for Tower of Desire.
+Madara: crimson armour, storm clouds and indigo Susanoo.
+Doflamingo: pink feathers, puppet strings and gold accents.
+Aizen: cracked porcelain, icy mirror facets and blue-violet light.
+These PNGs are text-free backgrounds. Portraits, borders, health and pixel text are separate UI layers.
+Original generated PNGs are preserved. The game displays them with a centred cover crop.
+Exact prompts are in GENERATION PROMPTS.txt beside this file.

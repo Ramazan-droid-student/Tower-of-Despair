@@ -1,0 +1,5 @@
+Generated with built-in image_gen. PNGs copied unchanged with generated alpha preserved.
+Madara: blue armoured tengu / Perfect Susanoo; Doflamingo: pink feather coat; Aizen: decorative violet spirit dragon (not an asserted canon technique).
+No text baked into images: names and HP are drawn using PixelGameFont.
+Madara corrections and final prompts are included in GENERATION PROMPTS.json.
+Reference: https://naruto.fandom.com/wiki/Madara_Uchiha

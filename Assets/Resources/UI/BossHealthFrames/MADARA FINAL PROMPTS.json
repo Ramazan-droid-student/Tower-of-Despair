@@ -1,0 +1,14 @@
+[
+  {
+    "key": "MadaraCorrectedFrame",
+    "path": "C:/Users/User/.codex/generated_images/01a264fe-4663-7851-8fd6-5dce885fee8b/exec-1570d5f7-be4c-43b1-a58c-724eba64b1fa.png",
+    "transparent": true,
+    "prompt": "Use case: precise-object-edit. Edit this game HUD ornament sprite. CORRECT THE CHARACTER: this must depict Madara Uchiha's COMPLETE BODY PERFECT SUSANOO, not Sasuke's purple skeletal Susanoo. REPLACE purple skeletal horned warrior with a BLUE chakra TENGU SAMURAI: distinctly angular long projecting tengu nose, closed armored face mask, narrow glowing eyes, tall traditional tengu headgear, broad layered lamellar samurai shoulder and chest plates, enormous folded armored wing shapes curving behind both shoulders. Helmet and face shown slight THREE QUARTER angle so the long angular nose is visibly projecting. No skeleton ribcage, no skull teeth, no purple chakra, no giant demon horns, NO red sharingan disc on forehead. All Susanoo body, armor and hands in rich cobalt BLUE with azure/cyan highlights and deep navy outlines. Both BLUE armored hands grip the ends of the UI bar. Keep precisely the same wide composition, overall frame outline, canvas aspect, central dark EMPTY rectangle position, crisp pixel art style, transparent background, and small crimson decorative frame trims. Keep center EMPTY without any text, numbers or filled health bar. The dark usable opening stays in lower middle at about 12%-88% horizontal and 58%-82% vertical. Only replace character silhouette and palette, don't move the bar."
+  },
+  {
+    "key": "MadaraCorrectedDialogue",
+    "path": "C:/Users/User/.codex/generated_images/01a264fe-4663-7851-8fd6-5dce885fee8b/exec-68a0fe65-8aec-41fc-aca3-07bfba17e0dc.png",
+    "transparent": false,
+    "prompt": "Use case: precise-object-edit. Correct this pixel art Madara dialogue background. Keep dark crimson cloudy left TWO THIRDS quiet for runtime text, sharingan motifs, wide canvas and pixel art. REPLACE the purple ribcage horned skeleton on right with the recognizable BLUE COMPLETE BODY PERFECT SUSANOO of Madara Uchiha: blue chakra TENGU SAMURAI, closed face mask with a distinct angular LONG TENGU NOSE, head slightly three-quarter to show projecting nose, narrow glowing eyes, traditional tall tengu headgear, broad layered lamellar samurai chest and shoulder armor, hint of folded wing behind shoulder. Rich cobalt BLUE, azure and cyan highlights with navy shadows. NO purple, NO skull teeth, NO skeletal ribs, NO crown sharingan disc, NO generic demon horns. Fully show the entire helmet and face within the right third with margin, plus chest. No text, no UI, no letters or numbers. Opaque background. Keep left area dark and readable."
+  }
+]

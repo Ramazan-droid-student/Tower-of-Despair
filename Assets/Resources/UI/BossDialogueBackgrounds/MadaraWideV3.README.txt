@@ -1,0 +1,7 @@
+Generated with built-in image_gen. PNG copied unchanged from the generated output.
+Designed for the 972 x 105 dialogue background. Canvas includes disposable top/bottom overscan.
+CampaignHud samples a single full-width strip with matching source/destination aspect ratio.
+UV height = (texture width * 105 / 972) / texture height; UV center Y = 0.526.
+No separate horizontal stretching of clouds or character. Blue tengu Susanoo remains at right.
+Runtime text and portrait are separate. Supersedes MadaraV2 for the current dialogue UI.
+Exact prompt: MadaraWideV3.prompt.txt.

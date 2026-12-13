@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ab2b17a6ab75924d9d9df52e132cd76, type: 3}
+  m_Name: Aizen
+  m_EditorClassIdentifier: Assembly-CSharp::BossDefinition
+  displayName: "\u0410\u0439\u0437\u0435\u043D"
+  universe: BLEACH
+  accent: {r: 0.62, g: 0.7, b: 1, a: 1}
+  speed: 0.448
+  maxHealth: 2420
+  baseDamage: 1
+  framesPerSecond: 9
+  nativeFacingLeft: 0
+  walkFrames:
+  - {fileID: 21300000, guid: ddb09eb6098fa5a44a2f072baa803c93, type: 3}
+  - {fileID: 21300000, guid: 580ea48612d4bd94286c91c9a184449f, type: 3}
+  - {fileID: 21300000, guid: e4b12a18968b5a149811f7a180b3d633, type: 3}
+  - {fileID: 21300000, guid: d8e6416f68c01424094d939c60da140b, type: 3}
+  - {fileID: 21300000, guid: 393026c0161708e43b42cc1848d72c53, type: 3}
+  - {fileID: 21300000, guid: b09c548de489e2645bb5ec5e3f8dc290, type: 3}
+  - {fileID: 21300000, guid: 90cf282d26e10ab4fb1481844e2d2c9f, type: 3}
+  - {fileID: 21300000, guid: 22ba4eb7052a1214bb2e8656eb925deb, type: 3}

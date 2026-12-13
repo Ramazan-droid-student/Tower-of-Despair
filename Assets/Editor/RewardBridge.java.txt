@@ -1,0 +1,97 @@
+package com.towerofdesire.ads;
+
+import android.app.Activity;
+import android.view.*;
+import android.widget.FrameLayout;
+import com.google.android.gms.ads.*;
+import com.google.android.gms.ads.interstitial.*;
+import com.google.android.gms.ads.rewarded.*;
+import java.util.concurrent.ConcurrentLinkedQueue;
+
+public final class RewardBridge {
+    private static final String BANNER="ca-app-pub-3940256099942544/6300978111";
+    private static final String VIDEO="ca-app-pub-3940256099942544/5224354917";
+    private static final String INTERSTITIAL="ca-app-pub-3940256099942544/1033173712";
+    private static final ConcurrentLinkedQueue<String> events=new ConcurrentLinkedQueue<>();
+    private static volatile String pending="";
+    private static AdView banner;
+    private static boolean started;
+    private static volatile boolean ready;
+    public static String poll(){return events.poll();}
+    private static void init(Activity a){
+        if(started)return;
+        started=true;
+        new Thread(()->{
+            try{ MobileAds.initialize(a.getApplicationContext(),status->ready=true); }
+            catch(RuntimeException failure){started=false;}
+        }).start();
+    }
+    private static void afterInit(Activity a,Runnable task,int attempts){
+        if(a.isFinishing() || a.isDestroyed())return;
+        init(a);
+        if(ready){task.run();return;}
+        if(attempts>0)a.getWindow().getDecorView().postDelayed(()->afterInit(a,task,attempts-1),200);
+    }
+    private static int bannerVersion;
+    public static void setBanner(Activity a,boolean visible,int bottom){
+        a.runOnUiThread(()->{
+            int version=++bannerVersion;
+            if(banner!=null){
+                if(banner.getParent() instanceof ViewGroup)((ViewGroup)banner.getParent()).removeView(banner);
+                banner.destroy();banner=null;
+            }
+            if(!visible)return;
+            afterInit(a,()->{
+                if(version!=bannerVersion)return;
+                try{
+                    banner=new AdView(a);
+                    banner.setAdSize(AdSize.BANNER);
+                    banner.setAdUnitId(BANNER);
+                    FrameLayout.LayoutParams layout=new FrameLayout.LayoutParams(-2,-2,Gravity.BOTTOM|Gravity.CENTER_HORIZONTAL);
+                    layout.bottomMargin=bottom;
+                    a.addContentView(banner,layout);
+                    banner.loadAd(new AdRequest.Builder().build());
+                }catch(RuntimeException ignored){}
+            },75);
+        });
+    }
+    public static void cancel(String id){if(pending.equals(id))pending="";}
+    private static void send(String id,String action){
+        if(pending.equals(id))events.add(id+":"+action);
+    }
+    public static void watch(Activity a,String id){
+        pending=id;
+        a.runOnUiThread(()->afterInit(a,()->{
+            if(!pending.equals(id))return;
+            try{
+                RewardedAd.load(a,VIDEO,new AdRequest.Builder().build(),new RewardedAdLoadCallback(){
+                    @Override public void onAdFailedToLoad(LoadAdError err){send(id,"failed");}
+                    @Override public void onAdLoaded(RewardedAd ad){
+                        if(!pending.equals(id))return;
+                        if(a.isFinishing() || a.isDestroyed() || !a.hasWindowFocus()){send(id,"failed");return;}
+                        ad.setFullScreenContentCallback(new FullScreenContentCallback(){
+                            @Override public void onAdDismissedFullScreenContent(){send(id,"closed");}
+                            @Override public void onAdFailedToShowFullScreenContent(AdError err){send(id,"failed");}
+                        });
+                        try{
+                            send(id,"showing");
+                            ad.show(a,reward->send(id,"earned"));
+                        }catch(RuntimeException e){send(id,"failed");}
+                    }
+                });
+            }catch(RuntimeException e){send(id,"failed");}
+        },75));
+    }
+    public static void showInterstitial(Activity a){
+        a.runOnUiThread(()->afterInit(a,()->{
+            try{
+                InterstitialAd.load(a,INTERSTITIAL,new AdRequest.Builder().build(),new InterstitialAdLoadCallback(){
+                    @Override public void onAdLoaded(InterstitialAd ad){
+                        if(a.isFinishing() || a.isDestroyed() || !a.hasWindowFocus())return;
+                        try{ad.show(a);}catch(RuntimeException ignored){}
+                    }
+                });
+            }catch(RuntimeException ignored){}
+        },75));
+    }
+}
