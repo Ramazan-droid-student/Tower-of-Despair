@@ -1,0 +1,27 @@
+{
+  "MadaraVoice": {
+    "page": "https://www.myinstants.com/en/instant/madara-genjutsu-bakarida-52147/",
+    "file": "https://www.myinstants.com/media/sounds/madara-genjutsu-bakarida.mp3",
+    "length": 5.88
+  },
+  "AizenYokoso": {
+    "page": "https://www.myinstants.com/en/instant/aizen-yokoso-full-55496/",
+    "file": "https://www.myinstants.com/media/sounds/aizen-yokoso-full.mp3",
+    "length": 4.153469387755102
+  },
+  "AizenTheme": {
+    "page": "https://www.myinstants.com/en/instant/treachery-46389/",
+    "file": "https://www.myinstants.com/media/sounds/treachery.mp3",
+    "length": 12.888
+  },
+  "MadaraTheme": {
+    "providedBy": "user",
+    "originalFilename": "NARUTO - Madara Uchiha Theme [Orchestral Version] [4IV8xxPOS1U].mp3",
+    "length": 172.40816326530611
+  },
+  "DoflamingoTheme": {
+    "providedBy": "user",
+    "originalFilename": "Doflamingo's Theme - One Piece OST [dmTeqPHDCGg].mp3",
+    "length": 193.0448979591837
+  }
+}
